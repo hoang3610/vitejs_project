@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    // Phiên bản JavaScript target
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    
+    // Module system
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    
+    // Output settings
+    "noEmit": true,
+    "jsx": "react-jsx",
+    
+    // Type checking
+    "strict": true,
+    "skipLibCheck": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    
+    // Path mapping để import dễ dàng
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@/components/*": ["src/shared/components/*"],
+      "@/hooks/*": ["src/shared/hooks/*"],
+      "@/services/*": ["src/shared/services/*"],
+      "@/utils/*": ["src/shared/utils/*"],
+      "@/types/*": ["src/shared/types/*"],
+      "@/features/*": ["src/features/*"]
+    }
+  },
+  
+  // Include files
+  "include": ["src"]
+}
